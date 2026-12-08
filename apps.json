@@ -16,10 +16,14 @@
         {
             "appId": "mes",
             "appName": "Opak Mes",
-            "version": "1.0.0",
-            "buildNumber": 1,
+            "version": "1.0.1",
+            "buildNumber": 2,
             "forceUpdate": true,
-            "updateDescription": [],
+            "updateDescription": [
+                "Sistem Güncellemleri",
+                "Hata Düzeltmeleri",
+                "Tasarımsal Düzenlemeler"
+            ],
             "releaseDate": "2026-06-10T18:15:00Z"
         },
         {
