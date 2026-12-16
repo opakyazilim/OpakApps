@@ -4,8 +4,8 @@
         {
             "appId": "mobil",
             "appName": "Opak Mobil",
-            "version": "1.0.6",
-            "buildNumber": 7,
+            "version": "1.0.7",
+            "buildNumber": 8,
             "forceUpdate": false,
             "updateDescription": [
                 "Hata Güncellemeleri"
