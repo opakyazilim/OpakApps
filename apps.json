@@ -35,8 +35,8 @@
         {
             "appId": "depo",
             "appName": "Opak Depo",
-            "version": "1.0.6",
-            "buildNumber": 7,
+            "version": "1.0.7",
+            "buildNumber": 8,
             "forceUpdate": false,
             "updateDescription": [
                 "Yeni Özellikler",
