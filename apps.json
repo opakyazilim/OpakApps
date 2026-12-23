@@ -4,11 +4,11 @@
         {
             "appId": "mobil",
             "appName": "Opak Mobil",
-            "version": "1.0.7",
-            "buildNumber": 8,
+            "version": "1.0.8",
+            "buildNumber": 9,
             "forceUpdate": false,
             "updateDescription": [
-                "Hata Güncellemeleri"
+                "Hata Düzeltmeleri"
             ],
             "appstoreLink": "https://apps.apple.com/tr/app/opak-mobil/id6833518654",
             "enAzApi": 0,
