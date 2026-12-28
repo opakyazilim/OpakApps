@@ -4,8 +4,8 @@
         {
             "appId": "mobil",
             "appName": "Opak Mobil",
-            "version": "1.0.8",
-            "buildNumber": 9,
+            "version": "1.0.9",
+            "buildNumber": 10,
             "forceUpdate": false,
             "updateDescription": [
                 "Hata Düzeltmeleri"
